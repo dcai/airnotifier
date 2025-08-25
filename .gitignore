@@ -7,3 +7,7 @@ airnotifier.err
 airnotifier.log
 config.py
 .cache
+mongo/
+logs/
+*~
+.env
